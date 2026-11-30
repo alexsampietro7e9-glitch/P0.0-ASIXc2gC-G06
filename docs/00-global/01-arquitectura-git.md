@@ -4,7 +4,6 @@
 
 Este documento describe cómo está construida la infraestructura completa, por qué se ha diseñado así y cómo se relacionan las máquinas entre sí. El detalle de instalación de cada máquina está en su propio documento (ver [Índice](#índice)).
 
-> Este documento se basa en la documentación de cada máquina. Lo que no se ha podido verificar o queda como limitación está recogido en el apartado [13](#13-limitaciones-conocidas-y-mejoras).
 
 ## Índice
 
